@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T22:28:57.340379+00:00",
+    "generated_at": "2026-12-01T06:26:16.948348+00:00",
     "source": "wechat-reading-skill-gateway",
     "total_books": 20,
-    "total_notes": 708
+    "total_notes": 716
   },
   "books": [
     {
@@ -12,7 +12,7 @@
       "author": "程冕(译)",
       "cover": "https://res.weread.qq.com/wrepub/CB_6fu2gA2gq37L77575gEwc1sy_parsecover",
       "category": "",
-      "note_count": 1,
+      "note_count": 9,
       "chapters": [
         {
           "uid": 1,
@@ -351,6 +351,78 @@
         }
       ],
       "notes": [
+        {
+          "id": "CB_EJX0f50dE1O277875SDRV3AT_10_1664-1679",
+          "chapter": "什么是整体性学习",
+          "chapter_uid": 10,
+          "highlight": "问题、观念、理论等）都需要联系",
+          "comment": "",
+          "color": "blue",
+          "created_at": 1796022316
+        },
+        {
+          "id": "CB_EJX0f50dE1O277875SDRV3AT_6_986-1001",
+          "chapter": "怎样算作聪明完全取决于你自己怎么看",
+          "chapter_uid": 6,
+          "highlight": "第二个目标是提供一系列学习技术",
+          "comment": "",
+          "color": "blue",
+          "created_at": 1796022106
+        },
+        {
+          "id": "CB_EJX0f50dE1O277875SDRV3AT_6_871-881",
+          "chapter": "怎样算作聪明完全取决于你自己怎么看",
+          "chapter_uid": 6,
+          "highlight": "第一是整体性学习策略",
+          "comment": "",
+          "color": "blue",
+          "created_at": 1796022097
+        },
+        {
+          "id": "CB_EJX0f50dE1O277875SDRV3AT_6_633-660",
+          "chapter": "怎样算作聪明完全取决于你自己怎么看",
+          "chapter_uid": 6,
+          "highlight": "而是为了教会你学习的策略。这个学习策略就是整体性学习，",
+          "comment": "",
+          "color": "blue",
+          "created_at": 1796022083
+        },
+        {
+          "id": "CB_EJX0f50dE1O277875SDRV3AT_5_827-846",
+          "chapter": "是什么让一个人更聪明",
+          "chapter_uid": 5,
+          "highlight": "所谓的聪明是指能学得更快、记得更多更牢",
+          "comment": "",
+          "color": "blue",
+          "created_at": 1796022063
+        },
+        {
+          "id": "CB_EJX0f50dE1O277875SDRV3AT_2_2635-2670",
+          "chapter": "译者序",
+          "chapter_uid": 2,
+          "highlight": "“能量管理”​、​“时间控制”​、​“习惯养成”​、​“批处理”和“自我教育”​，",
+          "comment": "",
+          "color": "blue",
+          "created_at": 1796021941
+        },
+        {
+          "id": "CB_EJX0f50dE1O277875SDRV3AT_2_2499-2535",
+          "chapter": "译者序",
+          "chapter_uid": 2,
+          "highlight": "斯科特·扬不仅是比喻和类比的高手，而且善于吸收其他各种学习方法的可取之处",
+          "comment": "",
+          "color": "blue",
+          "created_at": 1796021926
+        },
+        {
+          "id": "CB_EJX0f50dE1O277875SDRV3AT_2_883-975",
+          "chapter": "译者序",
+          "chapter_uid": 2,
+          "highlight": "10天拿下线性代数，12个月内自学完成4年麻省理工学院计算机科学的33门课程，网友纷纷惊呼，",
+          "comment": "",
+          "color": "blue",
+          "created_at": 1796021756
+        },
         {
           "id": "CB_EJX0f50dE1O277875SDRV3AT_1_738-762",
           "chapter": "中文版序",
