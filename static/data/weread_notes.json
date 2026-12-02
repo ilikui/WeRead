@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T06:26:16.948348+00:00",
+    "generated_at": "2026-12-02T13:34:23.758262+00:00",
     "source": "wechat-reading-skill-gateway",
     "total_books": 20,
-    "total_notes": 716
+    "total_notes": 718
   },
   "books": [
     {
@@ -12,7 +12,7 @@
       "author": "程冕(译)",
       "cover": "https://res.weread.qq.com/wrepub/CB_6fu2gA2gq37L77575gEwc1sy_parsecover",
       "category": "",
-      "note_count": 9,
+      "note_count": 11,
       "chapters": [
         {
           "uid": 1,
@@ -351,6 +351,24 @@
         }
       ],
       "notes": [
+        {
+          "id": "CB_EJX0f50dE1O277875SDRV3AT_11_2035-2069",
+          "chapter": "结构",
+          "chapter_uid": 11,
+          "highlight": "建立良好的知识结构就是绘制一份优秀的地图，就是建造一座设计良好的城市",
+          "comment": "",
+          "color": "blue",
+          "created_at": 1796180342
+        },
+        {
+          "id": "CB_EJX0f50dE1O277875SDRV3AT_10_3330-3406",
+          "chapter": "什么是整体性学习",
+          "chapter_uid": 10,
+          "highlight": "整体性学习的基础就是将知识关联起来以达到记忆和应用知识的目的，开始学习的最佳技术是比喻、内在化、基于流程的记事和画图表法，这些方法构成了整体性学习的基础",
+          "comment": "",
+          "color": "blue",
+          "created_at": 1796180274
+        },
         {
           "id": "CB_EJX0f50dE1O277875SDRV3AT_10_1664-1679",
           "chapter": "什么是整体性学习",
