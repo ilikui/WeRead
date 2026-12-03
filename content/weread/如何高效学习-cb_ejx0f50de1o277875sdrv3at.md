@@ -5,8 +5,53 @@
   "book_id": "CB_EJX0f50dE1O277875SDRV3AT",
   "cover": "https://res.weread.qq.com/wrepub/CB_6fu2gA2gq37L77575gEwc1sy_parsecover",
   "category": "",
-  "note_count": 11,
+  "note_count": 16,
   "notes": [
+    {
+      "id": "CB_EJX0f50dE1O277875SDRV3AT_18_1454-1469",
+      "chapter": "拓展阶段",
+      "chapter_uid": 18,
+      "highlight": "深度拓展、横向拓展和纵向拓展。",
+      "comment": "",
+      "color": "blue",
+      "created_at": 1796285296
+    },
+    {
+      "id": "CB_EJX0f50dE1O277875SDRV3AT_17_1095-1140",
+      "chapter": "理解阶段",
+      "chapter_uid": 17,
+      "highlight": "你还需要了解这个公式是怎么得来的，它与其他公式的关系，以及怎样用它解决外面世界的各种问题。",
+      "comment": "",
+      "color": "blue",
+      "created_at": 1796280527
+    },
+    {
+      "id": "CB_EJX0f50dE1O277875SDRV3AT_16_1713-1761",
+      "chapter": "获取阶段",
+      "chapter_uid": 16,
+      "highlight": "简化表示在获取的信息中将无用的东西尽量删除，只有那些对你形成模型非常有帮助的例子才需要认真学习。",
+      "comment": "",
+      "color": "blue",
+      "created_at": 1796279905
+    },
+    {
+      "id": "CB_EJX0f50dE1O277875SDRV3AT_15_1307-1325",
+      "chapter": "整体性学习的顺序",
+      "chapter_uid": 15,
+      "highlight": "（5）应用",
+      "comment": "",
+      "color": "purple",
+      "created_at": 1796279707
+    },
+    {
+      "id": "CB_EJX0f50dE1O277875SDRV3AT_15_1091-1271",
+      "chapter": "整体性学习的顺序",
+      "chapter_uid": 15,
+      "highlight": "（1）获取（2）理解（3）拓展（4）纠错",
+      "comment": "",
+      "color": "purple",
+      "created_at": 1796279700
+    },
     {
       "id": "CB_EJX0f50dE1O277875SDRV3AT_11_2035-2069",
       "chapter": "结构",
@@ -116,7 +161,7 @@
 
 作者：程冕(译)
 
-共 **11** 条笔记。
+共 **16** 条笔记。
 
 ---
 
