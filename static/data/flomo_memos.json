@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T22:38:46.095033+00:00",
+    "generated_at": "2026-12-08T04:48:43.168741+00:00",
     "source": "flomo",
     "tag_filter": "Archive/Blog",
     "total_memos": 20
@@ -95,13 +95,14 @@
     },
     {
       "id": "MjYwNzQ3MjMy",
-      "content": "**我的常用工具**\n\n**开发工具**\n\n  * VS Code（通用编辑）\n\n  * STM32CubeIDE / Keil / IAR（MCU 开发）\n\n  * DaVinci Developer + Configurator Pro、EB tresos Studio（AUTOSAR 配置）\n\n  * MATLAB/Simulink + Embedded Coder（模型开发）\n\n  * CANoe（CAN 总线分析）\n\n  * Git（版本管理）\n\n  * Python 脚本（ARXML 批量处理 / 自动化）\n\n**阅读工具**\n\n  * 微信读书（划线同步进 flomo）\n\n  * RSS 阅读器（信息流聚合）\n\n**笔记工具**\n\n  * flomo（当前主力）\n\n  * 微信公众号（内容分发）\n\n  * 探索过：Notion、Obsidian、OneNote、SuperMemo、Zotero、Roam Research\n\n**硬件设备**\n\n  * STM32 开发板\n\n  * 示波器 / 万用表 / 逻辑分析仪 / 热成像仪（硬件调试）\n\n📎 相关：工具清单（旧版）→ https://v.flomoapp.com/mine/?memo_id=MTMzNDkxOTQ3",
+      "content": "**我的常用工具**\n\n**开发工具**\n\n  * VS Code（通用编辑）\n\n  * STM32CubeIDE / Keil / IAR（MCU 开发）\n\n  * DaVinci Developer + Configurator Pro、EB tresos Studio（AUTOSAR 配置）\n\n  * MATLAB/Simulink + Embedded Coder（模型开发）\n\n  * CANoe（CAN 总线分析）\n\n  * Git（版本管理）\n\n  * Python 脚本（ARXML 批量处理 / 自动化）\n\n**阅读工具**\n\n  * 微信读书（划线同步进 flomo）\n\n  * RSS 阅读器（信息流聚合）\n\n**笔记工具**\n\n  * flomo（当前主力）\n\n  * 微信公众号（内容分发）\n\n  * 探索过：Notion、Obsidian、OneNote、SuperMemo、Zotero、Roam Research\n\n**硬件设备**\n\n  * STM32 开发板\n\n  * 示波器 / 万用表 / 逻辑分析仪 / 热成像仪（硬件调试）\n\n📎 相关：工具清单（旧版）→ <https://v.flomoapp.com/mine/?memo_id=MTMzNDkxOTQ3>",
       "tags": [
         "Inbox/工具",
-        "Archive/Blog"
+        "Archive/Blog",
+        "Area/技术/工程工具链/汽车软件开发工具"
       ],
       "created_at": "2026-10-13T09:20:37",
-      "updated_at": "2026-11-03T08:17:54",
+      "updated_at": "2026-11-08T10:08:47",
       "url": "https://v.flomoapp.com/mine/?memo_id=MjYwNzQ3MjMy"
     },
     {
