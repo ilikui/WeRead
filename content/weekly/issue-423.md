@@ -1,6 +1,6 @@
 ---
 title: "科技爱好者周刊（第 423 期）：密码学发生了什么事"
-date: "2026-12-11T08:03:47+08:00"
+date: "2026-12-17T23:34:28+08:00"
 issue: 423
 source_url: "https://github.com/ruanyf/weekly/blob/master/docs/issue-423.md"
 original_url: "https://www.ruanyifeng.com/blog/weekly/"
@@ -256,7 +256,7 @@ OpenRouter 是世界最大的 AI 路由站，它披露了今年的统计数据�
 
 9、[SQLiteAnything](https://github.com/topcss/SQLiteAnything)
 
-这个项目使用 Python 脚本，以 SQLite 为基础提供12种数据库服务（比如 Reids、Kafka、MQTT、Elasticsearch），每种服务的协议接口都做好了。（[@topcss](https://github.com/ruanyf/weekly/issues/14378) 投稿）
+这个项目使用 Python 脚本，以 SQLite 为基础提供12种数据库服务（比如 Redis、Kafka、MQTT、Elasticsearch），每种服务的协议接口都做好了。（[@topcss](https://github.com/ruanyf/weekly/issues/14378) 投稿）
 
 10、[Noda](https://github.com/woodti/noda)（诺达画板）
 
