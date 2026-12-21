@@ -1,6 +1,6 @@
 ---
 title: "科技爱好者周刊（第 369 期）：Tim 与罗永浩的对谈"
-date: "2025-10-17T10:57:42+08:00"
+date: "2026-12-20T14:45:08+03:00"
 issue: 369
 source_url: "https://github.com/ruanyf/weekly/blob/master/docs/issue-369.md"
 original_url: "https://www.ruanyifeng.com/blog/weekly/"
@@ -362,7 +362,7 @@ IntelliJ IDEA 插件，基于 Git 日志提供可视化分析，并可以使用 
 
 ![](https://cdn.beekka.com/blogimg/asset/202510/bg2025101301.webp)
 
-基于 Vue 的桌面 AI 客户端，支持各类主流 AI 模型。（[@zerob13](http://github.com/ruanyf/weekly/issues/7888) 投稿）
+基于 Vue 的桌面 AI 客户端，支持各类主流 AI 模型。（[@zerob13](https://github.com/ruanyf/weekly/issues/7888) 投稿）
 
 3、[Summary Expressive](https://github.com/kid1412621/SummaryExpressive)
 

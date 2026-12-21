@@ -1,6 +1,6 @@
 ---
 title: "科技爱好者周刊（第 370 期）：正确的代码高亮"
-date: "2025-10-24T19:28:51+08:00"
+date: "2026-12-20T14:46:31+03:00"
 issue: 370
 source_url: "https://github.com/ruanyf/weekly/blob/master/docs/issue-370.md"
 original_url: "https://www.ruanyifeng.com/blog/weekly/"
@@ -207,7 +207,7 @@ Meta 公司新推出的一种压缩工具，适合压缩结构化数据（比如
 
 一个 React 组件，用来在网页中创建、编辑、预览 PDF 文档。（[@Haopeng138](https://github.com/ruanyf/weekly/issues/7925) 投稿）
 
-6、[Cent](http://github.com/glink25/Cent)
+6、[Cent](https://github.com/glink25/Cent)
 
 ![](https://cdn.beekka.com/blogimg/asset/202510/bg2025101703.webp)
 
