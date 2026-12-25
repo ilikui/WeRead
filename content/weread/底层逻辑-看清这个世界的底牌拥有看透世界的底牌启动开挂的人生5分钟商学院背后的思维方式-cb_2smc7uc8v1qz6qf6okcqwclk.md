@@ -5,8 +5,17 @@
   "book_id": "CB_2SmC7UC8V1qz6qf6okCQWClk",
   "cover": "https://res.weread.qq.com/wrepub/CB_4RW7Za7YC3LP6o76or6PCAq1_parsecover",
   "category": "",
-  "note_count": 105,
+  "note_count": 106,
   "notes": [
+    {
+      "id": "CB_2SmC7UC8V1qz6qf6okCQWClk_21_1910-1944",
+      "chapter": "指数级增长、正态分布和幂律分布",
+      "chapter_uid": 21,
+      "highlight": "商业世界里的大部分商业模式都被正态分布和幂律分布这两个数学模型主宰着",
+      "comment": "",
+      "color": "blue",
+      "created_at": 1798178491
+    },
     {
       "id": "CB_2SmC7UC8V1qz6qf6okCQWClk_20_6709-6770",
       "chapter": "如何做好时间管理",
@@ -962,7 +971,7 @@
 
 作者：刘润
 
-共 **105** 条笔记。
+共 **106** 条笔记。
 
 ---
 
