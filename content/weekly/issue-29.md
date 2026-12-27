@@ -1,6 +1,6 @@
 ---
 title: "每周分享第 29 期"
-date: "2024-04-19T23:44:48+08:00"
+date: "2026-12-24T11:45:11+03:00"
 issue: 29
 source_url: "https://github.com/ruanyf/weekly/blob/master/docs/issue-29.md"
 original_url: "https://www.ruanyifeng.com/blog/weekly/"
@@ -313,7 +313,7 @@ Youtube上有一个 CrashCourse 系列课程，介绍各个学科的比较基础
 
 Sol LeWitt 是一个美国画家，但是他根本不作画，而是用语言描述自己的画，让别人画出来。
 
-现在，有人做了一个 [JS 库](http://github.com/wholepixel/solving-sol)，专门用来根据他的描述，生成画作。
+现在，有人做了一个 [JS 库](https://github.com/wholepixel/solving-sol)，专门用来根据他的描述，生成画作。
 
 比如，第17号作品（1969）。
 
